@@ -39,12 +39,8 @@ body{font-family:'Inter',sans-serif;background:#fff;color:var(--text);font-size:
 
 nav{background:rgba(255,255,255,0.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);padding:14px 22px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:999}
 .nav-brand{font-size:13.5px;font-weight:700;color:var(--text-secondary);display:flex;align-items:center;gap:6px}
-.nav-logo{width:20px;height:20px;border-radius:6px;background:var(--primary);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.nav-logo::before{content:'';width:9px;height:9px;background:
-  linear-gradient(#fff,#fff) 0 0/4px 4px no-repeat,
-  linear-gradient(#fff,#fff) 5px 0/4px 4px no-repeat,
-  linear-gradient(#fff,#fff) 0 5px/4px 4px no-repeat,
-  linear-gradient(#fff,#fff) 5px 5px/4px 4px no-repeat}
+.nav-logo{width:24px;height:24px;border-radius:50%;overflow:hidden;flex-shrink:0;border:1px solid var(--border)}
+.nav-logo img{width:100%;height:100%;object-fit:cover;display:block}
 .nav-cta{background:var(--primary);color:#fff;border:none;padding:9px 18px;border-radius:10px;font-size:13px;font-weight:800;cursor:pointer;text-decoration:none;transition:background .15s}
 .nav-cta:hover{background:var(--primary-hover)}
 
@@ -121,6 +117,13 @@ section{padding:64px 20px}
 .final-cta p{color:rgba(255,255,255,0.85);font-size:14.5px;font-weight:600;margin-bottom:26px}
 .final-btn{display:inline-block;background:#fff;color:var(--primary);padding:18px 42px;border-radius:14px;font-size:16px;font-weight:900;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,0.18);transition:transform .15s;animation:ctaPulse 2.4s ease-in-out infinite}
 .final-btn:hover{transform:translateY(-2px) scale(1.03)}
+.final-btn-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.final-btn.outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.7);box-shadow:none;animation:none}
+.final-btn.outline:hover{background:rgba(255,255,255,0.12);transform:translateY(-2px)}
+.free-lesson-link{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:2px;transition:opacity .15s}
+.free-lesson-link:hover{opacity:.75}
+.hero-btn ~ div .free-lesson-link{color:var(--primary)}
+.final-btn ~ div .free-lesson-link{color:#fff}
 
 footer{text-align:center;padding:30px 20px;color:var(--text-secondary);font-size:12px;font-weight:600}
 </style>
@@ -128,8 +131,8 @@ footer{text-align:center;padding:30px 20px;color:var(--text-secondary);font-size
 <body>
 
 <nav>
-  <span class="nav-brand"><span class="nav-logo"></span> Zamira Russian</span>
-  <a href="https://t.me/m/OD0WXa9HY2My" target="_blank" class="nav-cta">Yozilish →</a>
+  <span class="nav-brand"><span class="nav-logo"><img src="https://pub-c5e23d214c2d4b06b554ecd5f5eded13.r2.dev/photo_2023-11-10_16-37-14.jpg" alt="Zamira"></span> Zamira Russian</span>
+  <a href="https://t.me/m/gyJz15OUMWFi" target="_blank" class="nav-cta">Yozilish →</a>
 </nav>
 
 <!-- HERO -->
@@ -139,7 +142,10 @@ footer{text-align:center;padding:30px 20px;color:var(--text-secondary);font-size
       <div class="hero-badge">👩‍🏫 Kurator bilan tarif</div>
       <h1>Yolg'iz emas — <span>shaxsiy kurator</span> bilan gapirishni boshlang</h1>
       <p class="hero-sub">Haftada 3 marta, kurator bilan yuzma-yuz. Sizning muammoyingizga, sizning darajangizga mos — <b>1ga1 personal yondashuv</b>.</p>
-      <a href="https://t.me/m/OD0WXa9HY2My" target="_blank" class="hero-btn">Joyimni band qilish →</a>
+      <a href="https://t.me/m/gyJz15OUMWFi" target="_blank" class="hero-btn">Joyimni band qilish →</a>
+      <div style="margin-top:16px">
+        <a href="https://t.me/m/gyJz15OUMWFi" target="_blank" class="free-lesson-link">🎓 Birinchi ochiq bepul darsga yozilish</a>
+      </div>
     </div>
 
     <div class="photo-frame">
@@ -248,11 +254,14 @@ footer{text-align:center;padding:30px 20px;color:var(--text-secondary);font-size
 </section>
 
 <!-- FINAL CTA -->
-<section style="background:#fff;padding:60px 20px 76px">
+<section class="fx" style="background:#fff;padding:60px 20px 76px">
   <div class="final-cta fx-child">
     <h2>Sayyora Erkinovna bilan<br>shaxsiy darslaringizni boshlang</h2>
     <p>Joylar cheklangan — hoziroq yozilib ulguring</p>
-    <a href="https://t.me/m/OD0WXa9HY2My" target="_blank" class="final-btn">💬 Menejerga yozish</a>
+    <div class="final-btn-row">
+      <a href="https://t.me/m/gyJz15OUMWFi" target="_blank" class="final-btn">🚀 Dasturga yozilish</a>
+      <a href="https://t.me/m/gyJz15OUMWFi" target="_blank" class="final-btn outline">🎓 Ochiq darsga yozilish</a>
+    </div>
   </div>
 </section>
 
